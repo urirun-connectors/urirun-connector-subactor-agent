@@ -1,0 +1,9 @@
+# wellmanifest.registry/toon@1 projection=SUBACTOR_AGENT_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[7]{id,uri,source_kind,effects}:
+  subactor-agent://host/cycle/command/run,subactor-agent://host/cycle/command/run,connector,write
+  subactor-agent://host/doctor/query/report,subactor-agent://host/doctor/query/report,connector,read
+  subactor-agent://host/loop/session/run,subactor-agent://host/loop/session/run,connector,read
+  subactor-agent://host/runs/query/list,subactor-agent://host/runs/query/list,connector,read
+  subactor-agent://host/state/query/status,subactor-agent://host/state/query/status,connector,read
+  subactor-agent://host/tasks/query/discover,subactor-agent://host/tasks/query/discover,connector,read
+  subactor-agent://host/trigger/event/emit,subactor-agent://host/trigger/event/emit,connector,read
