@@ -1,0 +1,31 @@
+DOCUMENT URIRUN_CONNECTOR_SUBACTOR_AGENT_ROUTES
+VERSION 1
+LANGUAGE EN
+MODE STRICT
+PURPOSE "Declarative Policy DSL v1.1 registry rules for urirun-connector-subactor-agent routes"
+POLICY "wellmanifest.registry/policy/v1"
+
+SOURCE SUBACTOR_AGENT_ROUTES
+  KIND = "connector"
+  ADAPTER = "json-entries@v1"
+  COLLECTION_KEY = "routes"
+  ROOTS = ["urirun_connector_subactor_agent/connector.manifest.json"]
+  SYMLINKS = "forbid"
+  PIN_MODE = "content-sha256"
+END
+
+PROJECTION SUBACTOR_AGENT_ROUTES_V1
+  SCHEMA = "wellmanifest.registry/connectors/v1"
+  FORMAT = "repo-json@1"
+  OUTPUT = "urirun_connector_subactor_agent/generated/subactor-agent-routes.projection.json"
+  ALSO_EMIT = ["toon@1"]
+  SORT_BY = ["uri"]
+END
+
+RULE REG-SEC-001 TYPE FORBIDDEN
+WHEN ENTRY.HAS_SECRET_LITERAL = TRUE OR ENTRY.IS_SYMLINK = TRUE
+FORBID INCLUDE
+
+RULE REG-CONN-001 TYPE REQUIRED
+WHEN ENTRY.SCHEME = "subactor-agent" AND ENTRY.EFFECTS SUBSET ["read", "write"]
+DO INCLUDE TARGET = SUBACTOR_AGENT_ROUTES_V1

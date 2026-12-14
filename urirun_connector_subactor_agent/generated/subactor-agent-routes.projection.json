@@ -1,0 +1,98 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:e27482751eacb1734b5a9965554bb347969a7072f39ac9a2f7af008672111611",
+      "effects": [
+        "write"
+      ],
+      "id": "subactor-agent://host/cycle/command/run",
+      "scheme": "subactor-agent",
+      "source_id": "SUBACTOR_AGENT_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_subactor_agent/connector.manifest.json",
+      "uri": "subactor-agent://host/cycle/command/run"
+    },
+    {
+      "content_sha256": "sha256:e27482751eacb1734b5a9965554bb347969a7072f39ac9a2f7af008672111611",
+      "effects": [
+        "read"
+      ],
+      "id": "subactor-agent://host/doctor/query/report",
+      "scheme": "subactor-agent",
+      "source_id": "SUBACTOR_AGENT_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_subactor_agent/connector.manifest.json",
+      "uri": "subactor-agent://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:e27482751eacb1734b5a9965554bb347969a7072f39ac9a2f7af008672111611",
+      "effects": [
+        "read"
+      ],
+      "id": "subactor-agent://host/loop/session/run",
+      "scheme": "subactor-agent",
+      "source_id": "SUBACTOR_AGENT_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_subactor_agent/connector.manifest.json",
+      "uri": "subactor-agent://host/loop/session/run"
+    },
+    {
+      "content_sha256": "sha256:e27482751eacb1734b5a9965554bb347969a7072f39ac9a2f7af008672111611",
+      "effects": [
+        "read"
+      ],
+      "id": "subactor-agent://host/runs/query/list",
+      "scheme": "subactor-agent",
+      "source_id": "SUBACTOR_AGENT_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_subactor_agent/connector.manifest.json",
+      "uri": "subactor-agent://host/runs/query/list"
+    },
+    {
+      "content_sha256": "sha256:e27482751eacb1734b5a9965554bb347969a7072f39ac9a2f7af008672111611",
+      "effects": [
+        "read"
+      ],
+      "id": "subactor-agent://host/state/query/status",
+      "scheme": "subactor-agent",
+      "source_id": "SUBACTOR_AGENT_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_subactor_agent/connector.manifest.json",
+      "uri": "subactor-agent://host/state/query/status"
+    },
+    {
+      "content_sha256": "sha256:e27482751eacb1734b5a9965554bb347969a7072f39ac9a2f7af008672111611",
+      "effects": [
+        "read"
+      ],
+      "id": "subactor-agent://host/tasks/query/discover",
+      "scheme": "subactor-agent",
+      "source_id": "SUBACTOR_AGENT_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_subactor_agent/connector.manifest.json",
+      "uri": "subactor-agent://host/tasks/query/discover"
+    },
+    {
+      "content_sha256": "sha256:e27482751eacb1734b5a9965554bb347969a7072f39ac9a2f7af008672111611",
+      "effects": [
+        "read"
+      ],
+      "id": "subactor-agent://host/trigger/event/emit",
+      "scheme": "subactor-agent",
+      "source_id": "SUBACTOR_AGENT_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_subactor_agent/connector.manifest.json",
+      "uri": "subactor-agent://host/trigger/event/emit"
+    }
+  ],
+  "entry_count": 7,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "SUBACTOR_AGENT_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_subactor_agent/connector.registry.policy",
+  "spec_sha256": "sha256:0a33983b0e228e964315a7276461208ed3e8e9a3676777812a2e23a010d00716",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
